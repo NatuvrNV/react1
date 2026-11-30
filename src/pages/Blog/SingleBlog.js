@@ -7,6 +7,53 @@ import "./Blog.css";
 import Footer from "../../components/Footer";
 import OptimizedImage from "../../components/OptimizedImage";
 
+// ---------------------------------------------------------------------------
+// Schema helpers
+// ---------------------------------------------------------------------------
+
+// Accepts blog.schema as an object OR a JSON string (even a double-stringified
+// one) and always returns ONE correctly serialised JSON string, or null if it
+// can't be parsed. This fixes Search Console's
+// `Invalid top level element "string"` error.
+//
+// It also removes any BreadcrumbList from the schema's @graph, because this
+// component already generates its own BreadcrumbList for every post
+// (avoids duplicate / conflicting breadcrumb markup).
+const getSchemaString = (schema) => {
+  if (!schema) return null;
+  try {
+    let obj = schema;
+
+    // Parse repeatedly in case the value was stringified more than once.
+    let guard = 0;
+    while (typeof obj === 'string' && guard < 3) {
+      obj = JSON.parse(obj);
+      guard += 1;
+    }
+
+    if (!obj || typeof obj !== 'object') return null;
+
+    if (Array.isArray(obj['@graph'])) {
+      obj = {
+        ...obj,
+        '@graph': obj['@graph'].filter((node) => node && node['@type'] !== 'BreadcrumbList'),
+      };
+    }
+
+    return JSON.stringify(obj);
+  } catch (e) {
+    console.error('Invalid blog.schema JSON:', e);
+    return null;
+  }
+};
+
+// Converts DD-MM-YY (e.g. "19-11-26") to ISO "2026-11-19".
+// Leaves already-ISO dates (or anything else) untouched.
+const toIsoDate = (d) => {
+  const m = /^(\d{2})-(\d{2})-(\d{2})$/.exec(d || '');
+  return m ? `20${m[3]}-${m[2]}-${m[1]}` : d;
+};
+
 // Injects/removes the Article + WebPage JSON-LD <script> tags for the
 // current blog, keyed by blog.url, from the static blogSchemas map.
 const useBlogSchema = (blog) => {
@@ -168,7 +215,14 @@ const SingleBlogPage = () => {
     ]
   };
 
-  // Author name — falls back to Pariniti Chawla when a post doesn't specify one
+  // Per-blog schema, normalised to a single valid JSON string
+  // (handles object, string, or double-stringified input).
+  const schemaString = getSchemaString(blog.schema);
+
+  // Valid ISO date for article:published_time
+  const publishedTime = toIsoDate(blog.date);
+
+  // Author name — falls back to Pariniti when a post doesn't specify one
   const authorName = blog.author || "Pariniti";
 
   // Body renderer: supports both flat Fulldescription (HTML string) and
@@ -233,7 +287,7 @@ const SingleBlogPage = () => {
   };
 
   // ---- Template A: title/date/description in one column, image grid in the other ----
-  // NOTE: the post title <h1> and BlogButton are now rendered ONCE, above the
+  // NOTE: the post title <h1> and BlogButton are rendered ONCE, above the
   // mobile/desktop split. Previously each breakpoint block rendered its own
   // <h1>{blog.title}</h1>, toggled with Bootstrap's d-block/d-none classes.
   // Those are display:none, not conditional rendering, so both H1s stayed in
@@ -443,15 +497,16 @@ const SingleBlogPage = () => {
         <meta name="twitter:site" content="@metaguise" />
         <meta name="twitter:creator" content="@metaguise" />
 
-        <meta property="article:published_time" content={blog.date} />
+        <meta property="article:published_time" content={publishedTime} />
         <meta property="article:section" content={blog.category} />
         <meta property="article:author" content={authorName} />
 
-        {/* Per-blog JSON schema, if present (separate from the article/webpage
-            schema injected by useBlogSchema above, which comes from blogSchemas.js) */}
-        {blog.schema && (
+        {/* Per-blog JSON schema, if present. getSchemaString() makes sure it is
+            output as ONE valid JSON object (never a quoted/escaped string) and
+            strips any BreadcrumbList so it doesn't duplicate the one below. */}
+        {schemaString && (
           <script type="application/ld+json">
-            {JSON.stringify(blog.schema)}
+            {schemaString}
           </script>
         )}
 

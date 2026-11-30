@@ -6,7 +6,7 @@
 > 1,800+ projects completed since 2019. 150+ workforce including 70+ specialists.
 > Headquartered in Gurugram.
 > Legal entity: Metaguise Technology LLP.
-> Last updated: 2026-09-02
+> Last updated: 2026-11-20
 
 ## About
 
@@ -240,7 +240,10 @@ assembly of panels.
 wind-driven facades installed in India. Key-shaped elements in aluminium and stainless
 steel are suspended so they move with the wind, so the surface shifts continuously
 through the day with no motor, actuator or control system — nothing to power, service
-or fail. The facade is animated by the weather rather than by machinery.
+or fail. The facade is animated by the weather rather than by machinery. Installed at
+Zoee Nails, Rajouri Garden, Delhi, where soft-gold hexagonal keys, each suspended from
+two screws, shift and shimmer in wind and rain over a retail frontage with integrated
+lighting.
 
 **MetaSlider** — Mechanically kinetic. Sliding panels allow the building skin to be
 reconfigured through the day, opening for light and view or closing for privacy, shade
@@ -276,7 +279,9 @@ scale-work while being engineered as a modern rainscreen.
 **MetaCassette** — Modular cassette panels on a clean contemporary grid. The most
 restrained system in the range, specified where the architecture should lead and the
 facade should read as a precise, quiet surface. Widely used on commercial and
-institutional elevations.
+institutional elevations. Available in solid and perforated versions; perforated
+MetaCassette is used on hospital and university projects such as Sohana Hospital
+(MetaGrey finish) and GLS University.
 
 **MetaPlank** — Horizontal plank profile with natural texture, giving a strong linear
 emphasis. Used to lengthen a facade visually and to bring warmth to elevations that
@@ -344,6 +349,34 @@ and installation by Metaguise's own teams. The named systems are a starting poin
 limit.
 
 Full product detail: https://metaguise.com/all-products/
+
+### Product page for each system
+
+Each of the 23 named systems has its own page on the website:
+
+- MetaCoin — https://metaguise.com/all-products/metacoin/
+- MetaHive — https://metaguise.com/all-products/metahive/
+- MetaSequin — https://metaguise.com/all-products/metasequin/
+- MetaFin — https://metaguise.com/all-products/metafin/
+- MetaBlox — https://metaguise.com/all-products/metablox/
+- MetaHydra — https://metaguise.com/all-products/metahydra/
+- Cascading Keys — https://metaguise.com/all-products/cascadingkeys/
+- MetaSlider — https://metaguise.com/all-products/metaslider/
+- MetaFold — https://metaguise.com/all-products/metafold/
+- MetaPyramid — https://metaguise.com/all-products/metapyramid/
+- MetaCryst — https://metaguise.com/all-products/metacryst/
+- MetaShingles — https://metaguise.com/all-products/metashingle/
+- MetaCassette — https://metaguise.com/all-products/metacassette/
+- MetaPlank — https://metaguise.com/all-products/metaplank/
+- MetaFlute — https://metaguise.com/all-products/metaflute/
+- Solid Panel — https://metaguise.com/all-products/solidpanel/
+- MetaLouver — https://metaguise.com/all-products/metalouver/
+- MetaGate — https://metaguise.com/all-products/metagate/
+- MetaWood — https://metaguise.com/all-products/metawood/
+- MetaCorten — https://metaguise.com/all-products/metacorten/
+- MetaCopper — https://metaguise.com/all-products/metacopper/
+- MetaPatina — https://metaguise.com/all-products/metapatina/
+- MetaGrey — https://metaguise.com/all-products/metagrey/
 
 ## Cost
 
@@ -431,6 +464,10 @@ than an established portfolio, and enquiries from outside India are welcome.
 Stadiums, malls, airports, corporate and institutional buildings, universities,
 hospitals, showrooms and retail, residential towers, villas and bungalows.
 
+**Where can I download a brochure?**
+Metaguise publishes a Coffee Table Book brochure, "Odyssey", covering its facade
+products and projects. It is available through a request form at https://metaguise.com/ctb/
+
 ## Selected projects
 
 ### Sports and public infrastructure
@@ -481,6 +518,157 @@ hospitals, showrooms and retail, residential towers, villas and bungalows.
 
 Full portfolio with images: https://metaguise.com/all-projects/
 
+### Recent and featured project case studies
+
+These projects have dedicated pages and, in several cases, dedicated blog case studies.
+
+- **Zoee Nails, Rajouri Garden, Delhi** — Retail frontage clad in Cascading Keys, Metaguise's
+  wind-driven kinetic system. Soft-gold hexagonal keys, each hung from two screws, shift and
+  shimmer in wind and rain; the facade has integrated lighting and sculpted oval window
+  cutouts. https://metaguise.com/all-projects/zoee-nails-kinetic-facade-rajouri-garden-delhi/
+- **AEK Flagship, Golf Course Road, Gurugram** — Commercial facade in a champagne-gold
+  sequin-panel finish. https://metaguise.com/all-projects/aek-flagship-golf-course-road-gurugram/
+- **Radiance Hotel, Sirsa, Haryana** — Hotel elevation in MetaCoin, in a champagne-gold finish.
+  https://metaguise.com/all-projects/radiance-hotel-sirsa-haryana-metacoin-elevation/
+- **Miraj International Stadium, Udaipur, Rajasthan** — Stadium facade using MetaCoin, with a
+  MetaCryst suspended canopy overhead (see MetaCryst above).
+  https://metaguise.com/all-projects/miraj-international-stadium-udaipur-rajasthan/
+- **Himachal Indoor Stadium, Nadaun, Himachal Pradesh** — Government sports facility facade;
+  see blog case study https://metaguise.com/blog/himachal-indoor-stadium-facade-nadaun/
+- **Hadapsar** — Commercial facade in perforated MetaCassette.
+  https://metaguise.com/all-projects/hadapsar-railway-station-pune/
+- **Westin Whiteland Residences, Gurugram** — First MetaHive installation.
+  https://metaguise.com/all-projects/westin-whiteland-residences-gurugram/
+- **Tanishq Jewellery flagship, South Extension, New Delhi** — MetaCoin jewellery showroom
+  facade. https://metaguise.com/all-projects/tanishq-jewellery-flagship-facade-new-delhi/
+- **Apex Hospital, Varanasi** — Hospital facade with a Banaras-ghats design narrative; see
+  https://metaguise.com/blog/banaras-ghats-facade-apex-hospital-varanasi/
+- **Krishna portrait facade, hotel in Vrindavan** — MetaCoin facade forming a portrait of
+  Krishna; see https://metaguise.com/blog/krishna-portrait-facade-vrindavan-hotel-metacoin/
+- **RK Arcade, Dhanbad** — Staggered louvre facade; see
+  https://metaguise.com/blog/staggered-louver-facade-rk-arcade-dhanbad/
+- **Metaland Experience Centre, Gurugram** — Metaguise's own experience centre facade, using
+  MetaSequin.
+  https://metaguise.com/all-projects/metaland-experience-centre-facade-gurugram/
+- **Ahir Infra commercial office, Golf Course Road, Gurugram** — Office building with MetaCoin
+  parametric cladding.
+  https://metaguise.com/all-projects/ahir-infra-commrcial-office-gurugram-golf-course-road/
+- **Sohana Hospital, Mohali** — Perforated MetaCassette in MetaGrey.
+  https://metaguise.com/all-projects/sohana-hospital-mohali-installation-of-hope/
+- **GLS University, Ahmedabad** — Education campus facade in perforated MetaCassette.
+  https://metaguise.com/all-projects/glsuniversity-ahmedabad-education-institute-facade/
+- **The Block, Gurugram** — Luxury residence elevation in MetaCassette and MetaLouver.
+  https://metaguise.com/all-projects/the-block-luxury-residence-elevation-gurugram/
+- **Copper Canvas, Jaipur** — Residential elevation in a copper-toned finish.
+  https://metaguise.com/all-projects/copper-canvas-house-elevation-jaipur/
+- **Peacock Mesh, New Delhi** — Mesh-pattern facade retrofit on an existing residence.
+  https://metaguise.com/all-projects/peacock-mesh-facade-retrofit-new-delhi/
+- **The Curtain, Noida** — High-rise building elevation.
+  https://metaguise.com/all-projects/the-curtain-highrise-building-elevation-noida/
+
+### Complete project index (project pages on metaguise.com)
+
+The website's project sitemap lists 91 individually documented projects. Each page is at
+https://metaguise.com/all-projects/<slug>/ and the slug is shown in brackets. Many
+residential projects are titled by name or plot reference rather than by client.
+
+**Commercial, retail, hospitality, healthcare and institutional**
+
+- AB Jewels flagship store, Ahmedabad [ab-jewels-ahmedabad-flagship-store]
+- Achintya commercial office building, Kanpur [achintya-commercial-office-building-facade-kanpur]
+- AEK Flagship, Golf Course Road, Gurugram [aek-flagship-golf-course-road-gurugram]
+- Ahir Infra commercial office, Golf Course Road, Gurugram [ahir-infra-commrcial-office-gurugram-golf-course-road]
+- Blossoms Childcare Hospital, Bareilly [blossoms-childcare-hospital-elevation-bareilly]
+- Cityspace82 Architecture Studio office, Gurugram [cityspace82-architecture-studio-office-facade-gurugram]
+- Deepak Sweets shop, Bareilly [deepak-sweets-shop-elevation-bareilly]
+- Fortis Hospital, Gurugram [fortis-hospital-facade-gurugram]
+- GLS University, Ahmedabad [glsuniversity-ahmedabad-education-institute-facade]
+- Gowri Jewellery retail store, Hyderabad [gowri-jewellery-retail-elevation-hyderabad]
+- Hadapsar [hadapsar-railway-station-pune]
+- HLP [hlp-facade-project]
+- Metaland Experience Centre, Gurugram [metaland-experience-centre-facade-gurugram]
+- Micasa retail building, New Delhi [micasa-retail-building-elevation-new-delhi]
+- Miraj International Stadium, Udaipur, Rajasthan [miraj-international-stadium-udaipur-rajasthan]
+- Pain Flame clinic, Gurugram [pain-flame-clinic-facade-gurugram]
+- Prem Hospital, Meerut [prem-hospital-metal-facade-meerut]
+- Radiance Hotel, Sirsa, Haryana [radiance-hotel-sirsa-haryana-metacoin-elevation]
+- Rahul Sweets shop, Kanpur [rahul-sweets-shop-facade-kanpur]
+- RJ Jewellers, Jaipur [rj-jewellers-jewellery-store-facade-jaipur]
+- SBI (State Bank of India) [sbi-facade-project]
+- Sohana Hospital, Mohali [sohana-hospital-mohali-installation-of-hope]
+- Studio Ardete HQ [studio-ardete-hq]
+- Tanishq Jewellery flagship, New Delhi [tanishq-jewellery-flagship-facade-new-delhi]
+- The Curtain, high-rise building, Noida [the-curtain-highrise-building-elevation-noida]
+- The Ripple Effect [the-ripple-effect]
+- Wave City [wavecity-facade-project]
+- Westin Whiteland Residences, Gurugram [westin-whiteland-residences-gurugram]
+- Yashika [yashika]
+- Zenith [zenith]
+- Zoee Nails, Rajouri Garden, Delhi [zoee-nails-kinetic-facade-rajouri-garden-delhi]
+
+**Residential — villas, bungalows, farmhouses and builder floors**
+
+- 3DLF1 — "The Prism" [3dlf1-facade-design]
+- 5107 — "The Luminous Veil", parametric shingle facade [5107]
+- A13-43 — "The Stillwood Residence" [a13-43]
+- A18 — "Vista Residence" [a18]
+- A19 — "Aurelia Residence" [a19]
+- A297 — "The Confluence" [a297]
+- A56 — "Facet Residence" [a56]
+- Apex Residence [apex-residence]
+- B38 — "Corten Canvas" [b38]
+- C34-573 — "The Nexus" [c34-573]
+- C76 — "The Paramount" [c76]
+- Casa Stilgrove [casa-stilgrove]
+- Copper Canvas, house elevation, Jaipur [copper-canvas-house-elevation-jaipur]
+- CS5-MA — "The Ember House", metal shingle architecture [cs5-ma]
+- D5-3 — "The Vanguard", metal shingle facade [d5-3]
+- DLF4 — "The Frame House" [dlf4]
+- E81 — "The Elysian", parametric metal facade [e81]
+- Espace Nirvana [espace-nirvana]
+- The Sanctuary, farmhouse elevation, Delhi [the-sanctuary-farmhouse-elevation-delhi]
+- Kinetic Grid [kinetic-grid]
+- Linear Retreat [linear-retreat]
+- Luxe Manor, house elevation, Meerut [luxe-manor-house-elevation-meerut]
+- MA-543 — "Metal Mosaic", parametric metal facade [ma-543]
+- Monolith Garden [monolith-garden]
+- MVA-DL1 — "The Threshold", metal shingle design [mva-dl1]
+- Obsidian [obsidian]
+- Parametric Crown [parametric-crown]
+- Peach Street [peach-street]
+- Peacock Mesh, facade retrofit, New Delhi [peacock-mesh-facade-retrofit-new-delhi]
+- Q62-RA — "The Arc" [q62-ra]
+- Sachi [sachi]
+- Sacred Geometry [sacred-geometry]
+- Scaled Symphony [scaled-symphony]
+- Sculpted Silence, parametric metal shingle facade [sculpted-silence]
+- Skyport House, metal shingle design [skyport-house]
+- The Block, luxury residence, Gurugram [the-block-luxury-residence-elevation-gurugram]
+- The Overhang, house elevation, Kolkata [the-overhang-house-elevation-kolkata]
+- The Cantilever [the-cantilever]
+- The Cornerstone [the-cornerstone]
+- The Crest [the-crest]
+- The Crystal [the-crystal]
+- The Elevato [the-elevato]
+- The Frame, facade elevation, New Delhi [the-frame-facade-elevation-new-delhi]
+- The Golden Bloom, coin-pattern metal facade [the-golden-bloom]
+- The Haven [the-haven]
+- The Nest [the-nest]
+- The Panorama [the-panorama]
+- The Pavilion [the-pavilion]
+- The Podium [the-podium]
+- The Resonance [the-resonance]
+- The Ripple [the-ripple]
+- The Scale [the-scale]
+- The Solace [the-solace]
+- The Spine [the-spine]
+- The Stillwave [the-stillwave]
+- The Strata [the-strata]
+- The Undercurrent [undercurrent]
+- The Waveform [the-waveform]
+- Verdigris Veil [verdigris-veil]
+- Z1012 — "The Scallop Residence" [z1012]
+
 ## Key pages
 
 - Home — https://metaguise.com/
@@ -492,6 +680,13 @@ Full portfolio with images: https://metaguise.com/all-projects/
 - Contact — https://metaguise.com/contact/
 - Articles — https://metaguise.com/blogs/
 - Sitemap — https://metaguise.com/sitemap.xml
+- Coffee Table Book brochure "Odyssey" (download request form) — https://metaguise.com/ctb/
+- MetaParametric (parametric systems collection) — https://metaguise.com/metaparametric/
+- MetaForm (product collection) — https://metaguise.com/metaform/
+- MetaFunction (functional products collection) — https://metaguise.com/metafunction/
+- MetaSurface (finishes and surface collection) — https://metaguise.com/metasurface/
+- Privacy policy — https://metaguise.com/privacy-policy/
+- Terms and conditions — https://metaguise.com/terms-conditions/
 
 ## Blog articles
 
@@ -638,6 +833,91 @@ Full list of published articles on the Metaguise blog, from https://metaguise.co
 - Modern House Facade Design Trends for 2026 — https://metaguise.com/blog/modern-house-facade-design-trends-for-2026/
 - Bungalow and Duplex Facade Design Ideas for Indian Homes — https://metaguise.com/blog/bungalow-and-duplex-facade-design-ideas-for-indian-homes/
 - Facade Cladding Design Ideas for Indian Homes and Commercial Buildings — https://metaguise.com/blog/facade-cladding-design-ideas-for-indian-homes-and-commercial-buildings/
+
+### Newer articles (added in late 2026), grouped by topic
+
+The articles below were added after the list above. Each is summarised so the topic is clear.
+
+**Project case studies**
+
+- Krishna Portrait Facade, Vrindavan Hotel (MetaCoin) — A MetaCoin facade that forms a portrait of Krishna on a hotel in Vrindavan. — https://metaguise.com/blog/krishna-portrait-facade-vrindavan-hotel-metacoin/
+- Banaras Ghats Facade, Apex Hospital, Varanasi — A hospital facade in Varanasi designed around the Banaras ghats. — https://metaguise.com/blog/banaras-ghats-facade-apex-hospital-varanasi/
+- Miraj Stadium, Rajasthan — MetaCoin Facade — Case study of the Miraj stadium facade in Rajasthan using MetaCoin. — https://metaguise.com/blog/miraj-stadium-rajasthan-facade-metacoin/
+- Himachal Indoor Stadium Facade, Nadaun — Case study of the indoor stadium facade at Nadaun, Himachal Pradesh. — https://metaguise.com/blog/himachal-indoor-stadium-facade-nadaun/
+- Staggered Louver Facade, RK Arcade, Dhanbad — Case study of a staggered louvre facade on RK Arcade in Dhanbad. — https://metaguise.com/blog/staggered-louver-facade-rk-arcade-dhanbad/
+- Tanishq South Extension, Delhi — MetaCoin Facade — Case study of the Tanishq showroom facade in South Extension, Delhi. — https://metaguise.com/blog/tanishq-south-extension-delhi-facade-metacoin/
+- Metaland Gurugram — Facade Experience Centre — The story of Metaguise's own experience centre in Gurugram. — https://metaguise.com/blog/metaland-gurugram-facade-experience-centre/
+
+**Choosing a facade company or consultant**
+
+- Best Facade Company in India: How to Choose (2026) — https://metaguise.com/blog/best-facade-company-in-india-how-to-choose-2026/
+- Facade Company vs Architect: Who Should Design Your Exterior — https://metaguise.com/blog/facade-company-vs-architect-who-should-design-your-exterior/
+- How to Choose a Facade Company for Home or Office in India — https://metaguise.com/blog/how-to-choose-a-facade-company-for-home-or-office-india/
+- Commercial Facade Company India: What to Expect — https://metaguise.com/blog/commercial-facade-company-india-what-to-expect/
+- How to Choose a Facade Company in India: Red Flags Checklist — https://metaguise.com/blog/how-to-choose-a-facade-company-in-india-red-flags-checklist/
+- Facade Manufacturers in India: Signs of a Real Factory — https://metaguise.com/blog/facade-manufacturers-in-india-signs-of-a-real-factory/
+- Do You Need a Facade Consultant in India? — https://metaguise.com/blog/do-you-need-a-facade-consultant-india/
+
+**House, shop and building elevation design**
+
+- House Elevation Design in India: Ideas, Styles and Cost (2026 Guide) — https://metaguise.com/blog/house-elevation-design-in-india-ideas-styles-and-cost-2026-guide/
+- Budget House Elevation Design Ideas for Middle-Class Homes in India — https://metaguise.com/blog/budget-house-elevation-design-ideas-for-middle-class-homes-in-india/
+- G+1 and Single-Floor House Elevation Design Ideas — https://metaguise.com/blog/g-plus-1-and-single-floor-house-elevation-design-ideas/
+- Elevation Design for House in India: Types, Materials and How to Choose — https://metaguise.com/blog/elevation-design-for-house-in-india-types-materials-and-how-to-choose/
+- Aluminium Elevation Design: Complete Guide for Indian Homes and Commercial Buildings — https://metaguise.com/blog/aluminium-elevation-design-complete-guide-for-indian-homes-and-commercial-buildings/
+- Elevation Cladding Materials: Complete Guide for Every Budget and Climate — https://metaguise.com/blog/elevation-cladding-materials-complete-guide-for-every-budget-and-climate/
+- 3D Elevation Design Ideas: Textured Panels That Add Depth to Any Facade — https://metaguise.com/blog/3d-elevation-design-ideas-textured-panels-that-add-depth-to-any-facade/
+- Builder Floor Elevation Design in Delhi NCR — https://metaguise.com/blog/builder-floor-elevation-design-delhi-ncr/
+- Corner Plot House Elevation Design in India — https://metaguise.com/blog/corner-plot-house-elevation-design-india/
+- Shop Front Elevation Design: Metal Cladding Ideas — https://metaguise.com/blog/shop-front-elevation-design-metal-cladding-ideas/
+- Jewellery Showroom Facade Design in India — https://metaguise.com/blog/jewellery-showroom-facade-design-india/
+- Diwali Home Exterior Makeover: Facade Upgrades — https://metaguise.com/blog/diwali-home-exterior-makeover-facade-upgrades/
+- Compound Wall Design with Metal Screens — https://metaguise.com/blog/compound-wall-design-metal-screens/
+- Affordable Structural Panel Options for a New House Build in India — https://metaguise.com/blog/affordable-structural-panel-options-for-a-new-house-build-in-india/
+- Metal Facade and Elevation Work in India's Growing Tier-2 Cities — https://metaguise.com/blog/metal-facade-and-elevation-work-in-indias-growing-tier-2-cities/
+
+**Materials, finishes and product comparisons**
+
+- Corten Steel Facade: The Material That's Designed to Rust on Purpose — https://metaguise.com/blog/corten-steel-facade-the-material-thats-designed-to-rust-on-purpose/
+- ACP vs Metal Facade: Which Is Better in India? — https://metaguise.com/blog/acp-vs-metal-facade-which-is-better-india/
+- Wood Finish Aluminium Cladding — https://metaguise.com/blog/wood-finish-aluminium-cladding/
+- Mild Steel and Iron Facades in India: Coating and Rust Control — https://metaguise.com/blog/mild-steel-iron-facade-india-coating-rust-control/
+- Anodised Aluminium Cladding in India — https://metaguise.com/blog/anodised-aluminium-cladding-india/
+- Aluminium Panel Thickness for Facades: 2mm, 3mm, 4mm — https://metaguise.com/blog/aluminium-panel-thickness-for-facade-2mm-3mm-4mm/
+- Glass vs Metal Facade in India — https://metaguise.com/blog/glass-vs-metal-facade-india/
+- Best Facade Colours for India — https://metaguise.com/blog/best-facade-colours-india/
+- Corten Steel Canopy Design Ideas — https://metaguise.com/blog/corten-steel-canopy-design-ideas/
+- Kinetic Facade Materials Compared (India) — https://metaguise.com/blog/kinetic-facade-materials-compared-india
+- What Are Louvers Made Of? — https://metaguise.com/blog/what-are-louvers-made-of/
+- Cassette Panel Facade Systems: The Detail That Makes a Facade Look Genuinely Premium — https://metaguise.com/blog/cassette-panel-facade-systems-the-detail-that-makes-a-facade-look-genuinely-premium/
+- Perforated Metal Panel Design: Hole Size and Open Area — https://metaguise.com/blog/perforated-metal-panel-design-hole-size-open-area/
+
+**Engineering, manufacturing, installation and specification**
+
+- How Facade Panels Are Manufactured in India: The Process Nobody Shows You — https://metaguise.com/blog/how-facade-panels-are-manufactured-in-india-the-process-nobody-shows-you/
+- Facade Systems Explained: What's Actually Hiding Behind the Panel You See — https://metaguise.com/blog/facade-systems-explained-whats-actually-hiding-behind-the-panel-you-see/
+- Metal Facade Installation Process in India — https://metaguise.com/blog/metal-facade-installation-process-india/
+- Facade Installation Process in India: Step by Step — https://metaguise.com/blog/facade-installation-process-india-step-by-step/
+- Hairline Joints in Metal Cladding Explained — https://metaguise.com/blog/hairline-joints-metal-cladding-explained/
+- Curtain Wall vs Rainscreen Cladding — https://metaguise.com/blog/curtain-wall-vs-rainscreen-cladding/
+- Facade Mock-Up and Testing — https://metaguise.com/blog/facade-mock-up-and-testing/
+- Facade Mockup and Testing in India — https://metaguise.com/blog/facade-mockup-and-testing-india/
+- Wind Load on Metal Facades in India — https://metaguise.com/blog/wind-load-on-metal-facades-india/
+- Facade Warranty in India: What It Covers — https://metaguise.com/blog/facade-warranty-india-what-it-covers/
+- Facade Specification Guide for Architects in India — https://metaguise.com/blog/facade-specification-guide-for-architects-india/
+- Facade Renovation Cost in India — https://metaguise.com/blog/facade-renovation-cost-india/
+- Solar Shading Facade Design in India — https://metaguise.com/blog/solar-shading-facade-design-india/
+- West-Facing Facade Design in India — https://metaguise.com/blog/west-facing-facade-design-india/
+
+**Design concepts, patterns and kinetic facades**
+
+- Architectural Fins Design: Why This One Element Defines So Many Modern Facades — https://metaguise.com/blog/architectural-fins-design-why-this-one-element-defines-so-many-modern-facades/
+- Cantilever Facade Design: How a Building Appears to Float — https://metaguise.com/blog/cantilever-facade-design-how-a-building-appears-to-float/
+- Custom Facade Design: What Bespoke Actually Means and What to Expect — https://metaguise.com/blog/custom-facade-design-what-bespoke-actually-means-and-what-to-expect/
+- Geometric Facade Patterns in India — https://metaguise.com/blog/geometric-facade-patterns-india/
+- Balcony Louver Design Ideas in India — https://metaguise.com/blog/balcony-louver-design-ideas-india/
+- Kinetic Look Without Moving Parts — https://metaguise.com/blog/kinetic-look-without-moving-parts/
+- Wind-Driven Kinetic Facade in India — https://metaguise.com/blog/wind-driven-kinetic-facade-india/
 
 ## Profiles and press
 
