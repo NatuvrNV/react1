@@ -8,8 +8,11 @@
   ],
   "url": "miraj-international-stadium-udaipur-rajasthan",
   "location": "Udaipur, Rajasthan",
-"products": ["MetaCoin", "MetaCryst"],
-"projectType": "Institutional",
+  "products": [
+    "MetaCoin",
+    "MetaCryst"
+  ],
+  "projectType": "Institutional",
   "videoLink": "https://www.youtube.com/watch?v=XDySYVbYrQg",
   "alt": "A minimalist residential facade enhanced with MetaFin panels, creating vertical fluidity and visual rhythm.",
   "youtubeLink": "https://www.youtube.com/watch?v=XDySYVbYrQg",
@@ -90,5 +93,6 @@
       "src": "assets/Allprojects/commercial/Miraj Stadium/metacryst/miraj (30).webp",
       "alt": "Large span facade structure at Miraj Stadium"
     }
-  ]
+  ],
+  "definitionParagraph": "<a href=\"https://metaguise.com/blog/miraj-stadium-rajasthan-facade-metacoin/\">Miraj Cricket Stadium</a> in Rajasthan reinterprets India's architectural heritage through a parametric <a href=\"https://metaguise.com/all-products/metacoin/\">MetaCoin</a> facade of thousands of circular aluminium elements, digitally mapped to reveal silhouettes of sporting legends across a shifting, reflective surface. Wood-finish <a href=\"https://metaguise.com/all-products/metalouver/\">MetaLouvers</a> add environmental performance, while the integrated five-star hotel carries the design inward through the <a href=\"https://metaguise.com/all-products/metacryst/\">MetaCryst</a> underceiling system, whose crystalline geometry unites the stadium's scale with refined interior sophistication."
 }

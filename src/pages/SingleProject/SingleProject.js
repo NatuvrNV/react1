@@ -103,7 +103,31 @@ const SingleProject = () => {
 
   // Full definitionParagraph, shown below the carousel. h2Sections still
   // stay hidden-for-SEO only (see SeoContent below).
-  const projectDefinition = projectCopy?.definitionParagraph || null;
+  // Per-project JSON (definitionParagraph, contains <a> internal links) wins;
+  // falls back to projects-index.json. Rendered as HTML so links are clickable.
+  const projectDefinition =
+    project?.definitionParagraph || projectCopy?.definitionParagraph || null;
+
+  // Internal links inside the description: navigate in-app (no full reload)
+  // for same-site links, let everything else behave normally.
+  const handleDefinitionClick = (e) => {
+    const anchor = e.target.closest && e.target.closest("a");
+    if (!anchor) return;
+    try {
+      const url = new URL(anchor.href, window.location.origin);
+      const isSite =
+        url.hostname === "metaguise.com" ||
+        url.hostname === "www.metaguise.com" ||
+        url.origin === window.location.origin;
+      if (isSite && !e.metaKey && !e.ctrlKey && !e.shiftKey) {
+        e.preventDefault();
+        navigate(url.pathname + url.search + url.hash);
+        window.scrollTo(0, 0);
+      }
+    } catch (err) {
+      /* fall through to normal link behaviour */
+    }
+  };
 
   // Detail rows shown in the sidebar card. All optional: a row only renders
   // when its value exists. Read from the per-project JSON first, then
@@ -375,6 +399,20 @@ const SingleProject = () => {
 
   return (
     <div className="container main-container single-project-page">
+      {/* Highlight internal links (products / blogs / projects) inside the description */}
+      <style>{`
+        .project-definition-text a,
+        .project-definition-mobile a {
+          color: #3b82f6;
+          text-decoration: none;
+          font-weight: 500;
+        }
+        .project-definition-text a:hover,
+        .project-definition-mobile a:hover {
+          color: #60a5fa;
+          text-decoration: underline;
+        }
+      `}</style>
       <Helmet>
         <title>{project.metatittles || `${project.Projectname} | Premium Metal Facade Project | Metaguise`}</title>
         <meta name="description" content={project.metadescription || project.description || `Explore ${project.Projectname} - a stunning architectural metal facade project by Metaguise, India's leading facade specialist.`} />
@@ -451,7 +489,11 @@ const SingleProject = () => {
             (On desktop it stays in the Sidebar card.) */}
         {isMobile && projectDefinition && (
           <div className="col-12 project-definition-mobile">
-            <p className="project-definition-text">{projectDefinition}</p>
+            <p
+              className="project-definition-text"
+              onClick={handleDefinitionClick}
+              dangerouslySetInnerHTML={{ __html: projectDefinition }}
+            />
           </div>
         )}
 
@@ -468,6 +510,7 @@ const SingleProject = () => {
           instagramLink={project.instagramLink}
           projectSlug={project.url}
           projectDefinition={isMobile ? null : projectDefinition}
+          onDefinitionClick={handleDefinitionClick}
           projectDetails={projectDetails}
         />
 
@@ -489,7 +532,7 @@ const SingleProject = () => {
         Source: projects-index.json -> projectCopy (definitionParagraph, h2Sections)
       */}
       {projectCopy && (
-        <SeoContent projectCopy={projectCopy} />
+        <SeoContent projectCopy={projectCopy} definition={projectDefinition} />
       )}
 
       <Footer />
@@ -517,10 +560,11 @@ const visuallyHiddenStyle = {
 // Deliberately does NOT render projectCopy.h1 as an <h1> tag — the page
 // already has one visible <h1> (the project name, in Sidebar). A second
 // <h1> would hurt heading structure rather than help it.
-const SeoContent = ({ projectCopy }) => {
+const SeoContent = ({ projectCopy, definition }) => {
   if (!projectCopy) return null;
 
-  const { definitionParagraph, h2Sections } = projectCopy;
+  const { h2Sections } = projectCopy;
+  const definitionParagraph = definition || projectCopy.definitionParagraph;
 
   if (!definitionParagraph && !(h2Sections && h2Sections.length)) {
     return null;
@@ -532,7 +576,9 @@ const SeoContent = ({ projectCopy }) => {
       style={visuallyHiddenStyle}
       aria-hidden="false"
     >
-      {definitionParagraph && <p>{definitionParagraph}</p>}
+      {definitionParagraph && (
+        <p dangerouslySetInnerHTML={{ __html: definitionParagraph }} />
+      )}
 
       {Array.isArray(h2Sections) &&
         h2Sections.map((section, index) => (
@@ -717,6 +763,7 @@ const Sidebar = ({
   instagramLink,
   projectSlug,
   projectDefinition,
+  onDefinitionClick,
   projectDetails,
 }) => {
   const productsText = Array.isArray(projectDetails?.products)
@@ -746,7 +793,11 @@ const Sidebar = ({
       {(projectDefinition || detailRows.length > 0) && (
         <div className="project-details-card">
           {projectDefinition && (
-            <p className="project-definition-text">{projectDefinition}</p>
+            <p
+              className="project-definition-text"
+              onClick={onDefinitionClick}
+              dangerouslySetInnerHTML={{ __html: projectDefinition }}
+            />
           )}
           {detailRows.length > 0 && (
             <dl className="project-detail-rows">
